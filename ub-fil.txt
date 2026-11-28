@@ -1,0 +1,8 @@
+! Title: Meus Filtros Personalizados
+! Expires: 1 day
+
+! Bloqueia entrega do vídeo de anúncio no Erome
+||belygylykijife.com^$media,third-party
+
+! Oculta elementos visuais do overlay de anúncio apenas no Erome
+erome.com##.nv-blocker, .nv-skip, .nv-nonlinear, .nv-icon, .nv-recall
