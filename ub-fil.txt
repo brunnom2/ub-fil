@@ -14,6 +14,11 @@ aliexpress.com##div:has-text(Inscrever-se para notificações):upward(1)
 
 ! === Compras Paraguai - Bloqueio de Ads Internos e Externos ===
 
+||tags.refinery89.com^
+comprasparaguai.com.br##[id^="ads-block-"]
+comprasparaguai.com.br##[class*="BannerPopup"]
+comprasparaguai.com.br##[class*="PremiumPromo"]
+
 ! Bloqueio de scripts de anúncios e vitrine própria
 ||tags.refinery89.com^$third-party
 ||comprasparaguai.com.br/static/js/vitrine.js$script
