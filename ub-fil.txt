@@ -19,6 +19,10 @@ comprasparaguai.com.br##[id^="ads-block-"]
 comprasparaguai.com.br##[class*="BannerPopup"]
 comprasparaguai.com.br##[class*="PremiumPromo"]
 
+comprasparaguai.com.br##.banner-reserva
+comprasparaguai.com.br##[data-slot^="side-"]
+comprasparaguai.com.br##a[href*="/api/banners/"][href*="/click/"]
+
 ! Bloqueio de scripts de anúncios e vitrine própria
 ||tags.refinery89.com^$third-party
 ||comprasparaguai.com.br/static/js/vitrine.js$script
