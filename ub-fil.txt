@@ -6,3 +6,8 @@
 
 ! Oculta elementos visuais do overlay de anúncio apenas no Erome
 erome.com##.nv-blocker, .nv-skip, .nv-nonlinear, .nv-icon, .nv-recall
+
+! Bloqueia o pop-up de notificações do AliExpress
+aliexpress.com##._3KrBP
+aliexpress.com##div:has(> .UAEqK > img[alt="aliexpress"])
+aliexpress.com##div:has-text(Inscrever-se para notificações):upward(1)
