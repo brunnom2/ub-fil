@@ -12,11 +12,26 @@ aliexpress.com##._3KrBP
 aliexpress.com##div:has(> .UAEqK > img[alt="aliexpress"])
 aliexpress.com##div:has-text(Inscrever-se para notificações):upward(1)
 
-! POde apagar essa linha
-! pode apagar essa linha
-! pode apagar essa linha
-! pode apagar essa linha
-! pode apagar essa linha
-! pode apagar essa linha
-! pode apagar essa linha
-! pode apagar essa linha
+! === Compras Paraguai - Bloqueio de Ads Internos e Externos ===
+
+! Bloqueio de scripts de anúncios e vitrine própria
+||tags.refinery89.com^$third-party
+||comprasparaguai.com.br/static/js/vitrine.js$script
+||clarity.ms^$third-party
+
+! Ocultar banners internos, blocos de anúncios e espaços reservados
+comprasparaguai.com.br##.ctg-ads
+comprasparaguai.com.br##.banner-container
+comprasparaguai.com.br##.banner-item
+comprasparaguai.com.br##.adsense-vertical-busca
+comprasparaguai.com.br##.box--categorias-container__links__image > a[target="_blank"]
+comprasparaguai.com.br##.pub-menu-cotacao
+comprasparaguai.com.br###ads-block-2, #ads-block-3, #ads-block-4, #ads-block-5
+comprasparaguai.com.br###container-banners-rodape
+
+! Bloquear pop-up promocional e modal de assinatura Premium
+comprasparaguai.com.br###dialog-message
+comprasparaguai.com.br###premium-promo
+
+! Opcional: Ocultar banners de aviso de cookies e termos
+comprasparaguai.com.br###accept-cookies, #accept-policy
