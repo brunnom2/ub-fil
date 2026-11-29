@@ -12,46 +12,22 @@ aliexpress.com##._3KrBP
 aliexpress.com##div:has(> .UAEqK > img[alt="aliexpress"])
 aliexpress.com##div:has-text(Inscrever-se para notificações):upward(1)
 
-! === Compras Paraguai - Bloqueio de Ads Internos e Externos ===
+! === Compras Paraguai - Otimizado (uBlock Origin) ===
 
-||tags.refinery89.com^
-comprasparaguai.com.br##[id^="ads-block-"]
-comprasparaguai.com.br##[class*="BannerPopup"]
-comprasparaguai.com.br##[class*="PremiumPromo"]
-
-comprasparaguai.com.br##.banner-reserva
-comprasparaguai.com.br##[data-slot^="side-"]
-comprasparaguai.com.br##a[href*="/api/banners/"][href*="/click/"]
-
-! Bloqueio de scripts de anúncios e vitrine própria
+! Bloqueio de rede (ads, trackers e vitrine)
 ||tags.refinery89.com^$third-party
+||ads.comprasparaguai.com.br^$domain=comprasparaguai.com.br|comparaguay.com.py|comprasparaguai.com.ar|web.comprasparaguai.com.br
 ||comprasparaguai.com.br/static/js/vitrine.js$script
 ||clarity.ms^$third-party
-
-! Ocultar banners internos, blocos de anúncios e espaços reservados
-comprasparaguai.com.br##.ctg-ads
-comprasparaguai.com.br##.banner-container
-comprasparaguai.com.br##.banner-item
-comprasparaguai.com.br##.adsense-vertical-busca
-comprasparaguai.com.br##.box--categorias-container__links__image > a[target="_blank"]
-comprasparaguai.com.br##.pub-menu-cotacao
-comprasparaguai.com.br###ads-block-2, #ads-block-3, #ads-block-4, #ads-block-5
-comprasparaguai.com.br###container-banners-rodape
-
-! Bloquear pop-up promocional e modal de assinatura Premium
-comprasparaguai.com.br###dialog-message
-comprasparaguai.com.br###premium-promo
-
-! Opcional: Ocultar banners de aviso de cookies e termos
-comprasparaguai.com.br###accept-cookies, #accept-policy
-
-! Oculta containers de anúncios, banners e popups no Compras Paraguai
-comprasparaguai.com.br,comparaguay.com.py,comprasparaguai.com.ar,web.comprasparaguai.com.br##[id^="ads-block-"], [class*="banner" i], [class*="reserva" i], .modal-backdrop
-
-! Bloqueia scripts/requisições de terceiros presentes no código
-||ads.comprasparaguai.com.br^$domain=comprasparaguai.com.br|comparaguay.com.py|comprasparaguai.com.ar|web.comprasparaguai.com.br
 ||googletagmanager.com^$domain=comprasparaguai.com.br|comparaguay.com.py|comprasparaguai.com.ar|web.comprasparaguai.com.br
 ||hotjar.com^$domain=comprasparaguai.com.br|comparaguay.com.py|comprasparaguai.com.ar|web.comprasparaguai.com.br
-||clarity.ms^$domain=comprasparaguai.com.br|comparaguay.com.py|comprasparaguai.com.ar|web.comprasparaguai.com.br
 ||facebook.net^$domain=comprasparaguai.com.br|comparaguay.com.py|comprasparaguai.com.ar|web.comprasparaguai.com.br
 
+! Ocultar banners, blocos de anúncios e links patrocinados
+comprasparaguai.com.br,comparaguay.com.py,comprasparaguai.com.ar,web.comprasparaguai.com.br##[id^="ads-block-"], [data-slot^="side-"], .ctg-ads, .banner-container, .banner-item, .banner-reserva, .adsense-vertical-busca, .pub-menu-cotacao, #container-banners-rodape, .box--categorias-container__links__image > a[target="_blank"], a[href*="/api/banners/"][href*="/click/"], [class*="banner" i], [class*="reserva" i]
+
+! Ocultar popups, modais promocionais e backdrop
+comprasparaguai.com.br,comparaguay.com.py,comprasparaguai.com.ar,web.comprasparaguai.com.br##[class*="BannerPopup"], [class*="PremiumPromo"], #dialog-message, #premium-promo, .modal-backdrop
+
+! Opcional: Cookies e termos
+comprasparaguai.com.br,comparaguay.com.py,comprasparaguai.com.ar,web.comprasparaguai.com.br###accept-cookies, #accept-policy
