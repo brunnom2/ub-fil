@@ -44,3 +44,14 @@ comprasparaguai.com.br###premium-promo
 
 ! Opcional: Ocultar banners de aviso de cookies e termos
 comprasparaguai.com.br###accept-cookies, #accept-policy
+
+! Oculta containers de anúncios, banners e popups no Compras Paraguai
+comprasparaguai.com.br,comparaguay.com.py,comprasparaguai.com.ar,web.comprasparaguai.com.br##[id^="ads-block-"], [class*="banner" i], [class*="reserva" i], .modal-backdrop
+
+! Bloqueia scripts/requisições de terceiros presentes no código
+||ads.comprasparaguai.com.br^$domain=comprasparaguai.com.br|comparaguay.com.py|comprasparaguai.com.ar|web.comprasparaguai.com.br
+||googletagmanager.com^$domain=comprasparaguai.com.br|comparaguay.com.py|comprasparaguai.com.ar|web.comprasparaguai.com.br
+||hotjar.com^$domain=comprasparaguai.com.br|comparaguay.com.py|comprasparaguai.com.ar|web.comprasparaguai.com.br
+||clarity.ms^$domain=comprasparaguai.com.br|comparaguay.com.py|comprasparaguai.com.ar|web.comprasparaguai.com.br
+||facebook.net^$domain=comprasparaguai.com.br|comparaguay.com.py|comprasparaguai.com.ar|web.comprasparaguai.com.br
+
