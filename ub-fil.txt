@@ -1,4 +1,4 @@
-! Title: Meus Filtros Personalizados
+! Title: Filtro Central - Github
 ! Expires: 1 day
 
 ! Bloqueia entrega do vídeo de anúncio no Erome
