@@ -11,3 +11,12 @@ erome.com##.nv-blocker, .nv-skip, .nv-nonlinear, .nv-icon, .nv-recall
 aliexpress.com##._3KrBP
 aliexpress.com##div:has(> .UAEqK > img[alt="aliexpress"])
 aliexpress.com##div:has-text(Inscrever-se para notificações):upward(1)
+
+! POde apagar essa linha
+! pode apagar essa linha
+! pode apagar essa linha
+! pode apagar essa linha
+! pode apagar essa linha
+! pode apagar essa linha
+! pode apagar essa linha
+! pode apagar essa linha
